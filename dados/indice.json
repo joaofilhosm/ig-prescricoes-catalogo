@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "id": "depressao-no-adolescente",
+  "q": "Depressão no adolescente",
+  "area": "Pediatria",
+  "ped": true,
+  "tipo": "prescricao",
+  "n": 1,
+  "a": 0,
+  "e": 0,
+  "doc": "Prescrição (Instagram)",
+  "fonte": "Instagram @patoresumida",
+  "n_fontes": 1,
+  "tags": "Psiquiatria Depressão no adolescente Fluoxetina 20 mg/mL (gotas) Psicoterapia (TCC ou interpessoal) Plano de segurança PHQ-A 17 · TCC sem melho"
+ }
+]
