@@ -152,135 +152,99 @@
   },
   "erros": {
     "https://www.instagram.com/p/DgIIZbCpVBL/": {
-      "quando": "2026-12-03T16:53:22.578Z",
+      "quando": "2026-12-03T16:57:36.744Z",
       "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     },
     "https://www.instagram.com/p/DgFho2Wpfwz/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    },
-    "https://www.instagram.com/p/DgDBCR9JQsD/": {
-      "quando": "2026-12-03T16:53:22.578Z",
+      "quando": "2026-12-03T16:57:36.744Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
+    "https://www.instagram.com/p/DgDBCR9JQsD/": {
+      "quando": "2026-12-03T16:57:36.744Z",
+      "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
     "https://www.instagram.com/p/DgAX9c-JRnX/": {
-      "quando": "2026-12-03T16:53:22.578Z",
+      "quando": "2026-12-03T16:57:36.744Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/Df-APcVJatv/": {
-      "quando": "2026-12-03T16:53:22.578Z",
+      "quando": "2026-12-03T16:57:36.744Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/Df8SkV7ltQy/": {
-      "quando": "2026-12-03T16:53:22.578Z",
+      "quando": "2026-12-03T16:57:36.744Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/Df6PvTaFtCs/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "quando": "2026-12-03T16:57:36.744Z",
+      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/Df267RdlqZm/": {
-      "quando": "2026-12-03T16:53:22.578Z",
+      "quando": "2026-12-03T16:57:36.744Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/Df0hAdhljc5/": {
-      "quando": "2026-12-03T16:53:22.578Z",
+      "quando": "2026-12-03T16:57:36.744Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/DgGzPc5JVii/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "quando": "2026-12-03T16:57:36.744Z",
+      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/DgEUIuwpXQd/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "quando": "2026-12-03T16:57:36.744Z",
+      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/Df-9T08lsLh/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "quando": "2026-12-03T16:57:36.744Z",
+      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/Df58IBGlspk/": {
-      "quando": "2026-12-03T16:53:22.578Z",
+      "quando": "2026-12-03T16:57:36.744Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/Dfx5gTUlrkb/": {
-      "quando": "2026-12-03T16:53:22.578Z",
+      "quando": "2026-12-03T16:57:36.744Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/DfxnXx1FtC7/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
-    },
-    "https://www.instagram.com/p/Dfs46LIFsl5/": {
-      "quando": "2026-12-03T16:53:22.578Z",
+      "quando": "2026-12-03T16:57:36.744Z",
       "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     },
+    "https://www.instagram.com/p/Dfs46LIFsl5/": {
+      "quando": "2026-12-03T16:57:36.744Z",
+      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
+    },
     "https://www.instagram.com/p/Dfsw9sClqm_/": {
-      "quando": "2026-12-03T16:53:22.578Z",
+      "quando": "2026-12-03T16:57:36.744Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/DfqplqvFrHy/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "quando": "2026-12-03T16:57:36.744Z",
+      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/DfqFaTBllfn/": {
-      "quando": "2026-12-03T16:53:22.578Z",
+      "quando": "2026-12-03T16:57:36.744Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/DfplCWJFunY/": {
-      "quando": "2026-12-03T16:53:22.578Z",
+      "quando": "2026-12-03T16:57:36.744Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/DfnoV5bljfa/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    },
-    "https://www.instagram.com/p/Dfm7EUblkff/": {
-      "quando": "2026-12-03T16:53:22.578Z",
+      "quando": "2026-12-03T16:57:36.744Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
+    "https://www.instagram.com/p/Dfm7EUblkff/": {
+      "quando": "2026-12-03T16:57:36.744Z",
+      "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
     "https://www.instagram.com/p/DflOhonlueS/": {
-      "quando": "2026-12-03T16:53:22.578Z",
+      "quando": "2026-12-03T16:57:36.744Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/Dff8WyTFjfO/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
-    },
-    "https://www.instagram.com/p/DffES6OFheU/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
-    },
-    "https://www.instagram.com/p/DfcZorElomU/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
-    },
-    "https://www.instagram.com/p/Dfa_eo6luuI/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
-    },
-    "https://www.instagram.com/p/DfZ078zlqXi/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
-    },
-    "https://www.instagram.com/p/DfYOZn0Fqc0/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
-    },
-    "https://www.instagram.com/p/DfVjRkTltsW/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
-    },
-    "https://www.instagram.com/p/DfUwJfwlr8K/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
-    },
-    "https://www.instagram.com/p/DfTGMg0FodO/": {
-      "quando": "2026-12-03T16:53:22.578Z",
-      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
-    },
-    "https://www.instagram.com/p/DfQg7O7lie1/": {
-      "quando": "2026-12-03T16:53:22.578Z",
+      "quando": "2026-12-03T16:57:36.744Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     }
   },
@@ -292,5 +256,5 @@
     "publicado": true,
     "erros": 2
   },
-  "atualizadoEm": "2026-12-03T17:04:35.708Z"
+  "atualizadoEm": "2026-12-03T17:04:48.421Z"
 }
