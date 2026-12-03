@@ -161,8 +161,8 @@
       "motivo": "fora do padrão (marcador Rp/)"
     },
     "https://www.instagram.com/p/DgEUIuwpXQd/": {
-      "quando": "2026-12-03T16:45:12.116Z",
-      "motivo": "fora do padrão (marcador Rp/)"
+      "quando": "2026-12-03T18:14:51.501Z",
+      "motivo": "tempo do post esgotado no slide 6"
     },
     "https://www.instagram.com/p/Df-9T08lsLh/": {
       "quando": "2026-12-03T16:45:12.116Z",
@@ -236,7 +236,7 @@
     "erros": 1,
     "postsProcessados": 0,
     "limite": 2,
-    "duracaoSegundos": 573
+    "duracaoSegundos": 790
   },
-  "atualizadoEm": "2026-12-03T18:24:24.346Z"
+  "atualizadoEm": "2026-12-03T18:28:01.476Z"
 }
