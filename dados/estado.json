@@ -170,6 +170,10 @@
     "https://www.instagram.com/p/Df8SkV7ltQy/": {
       "quando": "2026-12-03T16:45:12.116Z",
       "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    "https://www.instagram.com/p/Df6PvTaFtCs/": {
+      "quando": "2026-12-03T16:45:12.116Z",
+      "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     }
   },
   "ultimoCiclo": {
@@ -180,5 +184,5 @@
     "publicado": true,
     "erros": 2
   },
-  "atualizadoEm": "2026-12-03T16:50:49.266Z"
+  "atualizadoEm": "2026-12-03T16:51:09.742Z"
 }
