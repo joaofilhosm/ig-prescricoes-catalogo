@@ -19,6 +19,13 @@
   },
   "ignorados": {},
   "erros": {},
-  "ultimoCiclo": null,
-  "atualizadoEm": "2026-12-03T16:12:37.183Z"
+  "ultimoCiclo": {
+    "quando": "2026-12-03T16:10:11.729Z",
+    "fonte": "graph",
+    "novos": 1,
+    "total": 1,
+    "publicado": true,
+    "erros": 0
+  },
+  "atualizadoEm": "2026-12-03T16:12:40.584Z"
 }
