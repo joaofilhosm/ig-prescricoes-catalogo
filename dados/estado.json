@@ -111,6 +111,25 @@
         "idade e peso"
       ],
       "slides": 11
+    },
+    "https://www.instagram.com/p/DgGPJ9KFqwy/": {
+      "ids": [
+        "receita-03-11",
+        "receita-03-12",
+        "receita-04-01",
+        "receita-02-08",
+        "receita-02-15",
+        "receita-05-08",
+        "receita-07-03",
+        "receita-09-09"
+      ],
+      "quando": "2026-12-03T16:42:49.529Z",
+      "sinais": [
+        "marcador Rp/",
+        "assinatura e carimbo",
+        "caso clínico"
+      ],
+      "slides": 9
     }
   },
   "ignorados": {},
@@ -125,12 +144,12 @@
     }
   },
   "ultimoCiclo": {
-    "quando": "2026-12-03T16:41:30.351Z",
+    "quando": "2026-12-03T16:42:49.529Z",
     "fonte": "graph",
-    "novos": 6,
-    "total": 31,
-    "publicado": false,
-    "erros": 0
+    "novos": 8,
+    "total": 33,
+    "publicado": true,
+    "erros": 2
   },
-  "atualizadoEm": "2026-12-03T16:44:58.420Z"
+  "atualizadoEm": "2026-12-03T16:45:01.517Z"
 }
