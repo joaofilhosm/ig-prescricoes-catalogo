@@ -148,6 +148,10 @@
     "https://www.instagram.com/p/Df58IBGlspk/": {
       "quando": "2026-12-03T16:45:12.116Z",
       "motivo": "fora do padrão (marcador Rp/, caso clínico)"
+    },
+    "https://www.instagram.com/reel/DgdeRARNHkK/": {
+      "quando": "2026-12-03T16:59:40.104Z",
+      "motivo": "post sem imagens"
     }
   },
   "erros": {
@@ -344,5 +348,5 @@
     "publicado": true,
     "erros": 2
   },
-  "atualizadoEm": "2026-12-03T17:12:44.957Z"
+  "atualizadoEm": "2026-12-03T17:12:45.914Z"
 }
