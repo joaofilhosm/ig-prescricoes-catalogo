@@ -1,1 +1,64 @@
-[]
+[
+ {
+  "id": "depressao-no-adolescente",
+  "q": "Depressão no adolescente",
+  "area": "Pediatria",
+  "tags": "Psiquiatria Depressão no adolescente Fluoxetina 20 mg/mL (gotas) Psicoterapia (TCC ou interpessoal) Plano de segurança PHQ-A 17 · TCC sem melho",
+  "pop": "",
+  "ps": [
+   {
+    "n": "Psiquiatria · VO · GOTAS",
+    "rx": "1. Fluoxetina 20 mg/mL (gotas) ------------ 1 frasco\nSig.: 1 gota = 2 mg. Semana 1: 5 gotas (10 mg) pela manhã. Depois: 10 gotas (20 mg). Manter por 6 a 12 meses após a remissão.\n2. Psicoterapia (TCC ou interpessoal) ------------ semanal\nSig.: Continuar junto com o medicamento.\n3. Plano de segurança ------------ na consulta\nSig.: Sinais de alerta, contatos, retirada de medicamentos e objetos perigosos de casa, combinado com os pais."
+   }
+  ],
+  "alta": [],
+  "ev": [],
+  "or": [
+   {
+    "n": "ATENÇÃO",
+    "rx": "Aviso da FDA: pode aumentar pensamentos suicidas no início em menores de 25 anos. Piora da ideação, agitação ou impulsividade: retorno no mesmo dia. Medicamento guardado com os pais."
+   }
+  ],
+  "ped": true,
+  "tipo": "prescricao",
+  "fonte": "Instagram @patoresumida",
+  "doc": "Prescrição (Instagram)",
+  "n_fontes": 1,
+  "especialidade": "Psiquiatria",
+  "antecedentes": "PHQ-A 17 · TCC sem melho",
+  "idadePeso": "15 a · 52 kg",
+  "casoClinico": "Estudante do 1º ano do ensino médio. Há 3 meses está triste, irritada, isolada no quarto e deixou o vôlei. Dorme 11 horas por dia e as notas caíram. Pensa às vezes que \"seria melhor não existir\", sem plano nem tentativa. PHQ-A de 17. Fez 8 sessões de psicoterapia na eMulti, sem melhora. TSH normal. Nega uso de substâncias.",
+  "base": "NICE NG134, 2019 · Maudsley, 2025",
+  "origem": "https://www.instagram.com/p/EXEMPLO/",
+  "autor": "patoresumida",
+  "data": "2026-11-20",
+  "ocr": [
+   "patoresumida",
+   "♫ ultmt., nobuddy · ✨",
+   "INFÂNCIA E ADOLESCÊNCIA · HUMOR 02 / 11",
+   "DEPRESSÃO NO ADOLESCENTE",
+   "Psiquiatria Pato Resumida",
+   "Infância e adolescência · Prescrição RECEITUÁRIO · PSIQUIATRIA",
+   "ANTECEDENTE PHQ-A 17 · TCC sem melho IDADE · PESO 15 a · 52 kg",
+   "CASO CLÍNICO",
+   "Estudante do 1º ano do ensino médio. Há 3 meses está triste, irritada, isolada no",
+   "quarto e deixou o vôlei. Dorme 11 horas por dia e as notas caíram. Pensa às vezes",
+   "que \"seria melhor não existir\", sem plano nem tentativa. PHQ-A de 17. Fez 8 sessões",
+   "de psicoterapia na eMulti, sem melhora. TSH normal. Nega uso de substâncias.",
+   "Rp/ VO · GOTAS",
+   "1. Fluoxetina 20 mg/mL (gotas) .................................................................................................... 1 frasco",
+   "Sig.: 1 gota = 2 mg. Semana 1: 5 gotas (10 mg) pela manhã. Depois: 10 gotas (20 mg). Manter por",
+   "6 a 12 meses após a remissão.",
+   "2. Psicoterapia (TCC ou interpessoal) .................................................................................... semanal",
+   "Sig.: Continuar junto com o medicamento.",
+   "3. Plano de segurança .................................................................................................... na consulta",
+   "Sig.: Sinais de alerta, contatos, retirada de medicamentos e objetos perigosos de casa,",
+   "combinado com os pais.",
+   "Baseado em NICE NG134, 2019 · Maudsley, 2025 ASSINATURA E CARIMBO",
+   "ATENÇÃO Aviso da FDA: pode aumentar pensamentos suicidas no início em menores de 25 anos.",
+   "Piora da ideação, agitação ou impulsividade: retorno no mesmo dia. Medicamento",
+   "guardado com os pais.",
+   "@patoresumida COMENTE PSIQUIATRIA E RECEBA O LI"
+  ]
+ }
+]
