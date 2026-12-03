@@ -157,12 +157,12 @@
   },
   "ignorados": {
     "https://www.instagram.com/p/DgGzPc5JVii/": {
-      "quando": "2026-12-03T18:00:40.636Z",
+      "quando": "2026-12-03T18:27:07.748Z",
       "motivo": "fora do padrão (marcador Rp/)"
     },
     "https://www.instagram.com/p/DgEUIuwpXQd/": {
-      "quando": "2026-12-03T18:14:51.501Z",
-      "motivo": "tempo do post esgotado no slide 6"
+      "quando": "2026-12-03T16:45:12.116Z",
+      "motivo": "fora do padrão (marcador Rp/)"
     },
     "https://www.instagram.com/p/Df-9T08lsLh/": {
       "quando": "2026-12-03T16:45:12.116Z",
@@ -221,22 +221,18 @@
     "https://www.instagram.com/p/Dfx5gTUlrkb/": {
       "quando": "2026-12-03T17:02:38.498Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
-    },
-    "https://www.instagram.com/p/DgGzPc5JVii/": {
-      "quando": "2026-12-03T18:14:51.501Z",
-      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     }
   },
   "ultimoCiclo": {
-    "quando": "2026-12-03T18:14:51.501Z",
+    "quando": "2026-12-03T18:27:07.748Z",
     "fonte": "graph",
     "novos": 0,
     "total": 40,
     "publicado": false,
-    "erros": 1,
+    "erros": 0,
     "postsProcessados": 0,
-    "limite": 2,
-    "duracaoSegundos": 790
+    "limite": 1,
+    "duracaoSegundos": 226
   },
-  "atualizadoEm": "2026-12-03T18:28:01.476Z"
+  "atualizadoEm": "2026-12-03T18:30:54.215Z"
 }
