@@ -24,6 +24,19 @@
         "idade e peso"
       ],
       "slides": 9
+    },
+    "https://www.instagram.com/p/DgP5cOHJVIW/": {
+      "ids": [
+        "combo-5-em-1-apostila-2-de-5"
+      ],
+      "quando": "2026-12-03T16:29:27.592Z",
+      "sinais": [
+        "marcador Rp/",
+        "caso clínico",
+        "baseado em",
+        "posologia (Sig.)"
+      ],
+      "slides": 6
     }
   },
   "ignorados": {},
@@ -45,5 +58,5 @@
     "publicado": true,
     "erros": 2
   },
-  "atualizadoEm": "2026-12-03T16:30:26.047Z"
+  "atualizadoEm": "2026-12-03T16:31:00.398Z"
 }
