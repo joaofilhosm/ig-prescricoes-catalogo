@@ -152,7 +152,7 @@
   },
   "erros": {
     "https://www.instagram.com/p/DgIIZbCpVBL/": {
-      "quando": "2026-12-03T17:02:38.498Z",
+      "quando": "2026-12-03T17:30:16.658Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     },
     "https://www.instagram.com/p/DgFho2Wpfwz/": {
@@ -216,5 +216,5 @@
     "publicado": true,
     "erros": 2
   },
-  "atualizadoEm": "2026-12-03T17:15:44.706Z"
+  "atualizadoEm": "2026-12-03T17:40:12.735Z"
 }
