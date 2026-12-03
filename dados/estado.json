@@ -61,12 +61,12 @@
     }
   },
   "ultimoCiclo": {
-    "quando": "2026-12-03T16:15:15.502Z",
+    "quando": "2026-12-03T16:27:05.467Z",
     "fonte": "graph",
-    "novos": 8,
-    "total": 8,
-    "publicado": true,
-    "erros": 2
+    "novos": 11,
+    "total": 19,
+    "publicado": false,
+    "erros": 1
   },
-  "atualizadoEm": "2026-12-03T16:30:11.977Z"
+  "atualizadoEm": "2026-12-03T16:30:13.022Z"
 }
