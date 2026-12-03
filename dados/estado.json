@@ -1,6 +1,31 @@
 {
   "versao": 1,
-  "processados": {},
+  "processados": {
+    "https://www.instagram.com/p/DgWMSaxJc9a/": {
+      "ids": [
+        "agitacao-grave",
+        "agitacao-por-cocaina",
+        "urgencia-psiquiatrica-comportamento-suicida",
+        "intoxicacao-por-triciclico",
+        "sindrome-serotoninergica",
+        "sindrome-neuroleptica-maligna",
+        "distonia-aguda",
+        "urgencia-psiquiatrica-catatonia"
+      ],
+      "quando": "2026-12-03T16:15:15.502Z",
+      "sinais": [
+        "marcador Rp/",
+        "assinatura e carimbo",
+        "antecedente",
+        "caso clínico",
+        "baseado em",
+        "posologia (Sig.)",
+        "atencao",
+        "idade e peso"
+      ],
+      "slides": 9
+    }
+  },
   "ignorados": {},
   "erros": {
     "https://www.instagram.com/p/DgaC-B8pcfC/": {
@@ -13,5 +38,5 @@
     }
   },
   "ultimoCiclo": null,
-  "atualizadoEm": "2026-12-03T16:16:50.996Z"
+  "atualizadoEm": "2026-12-03T16:17:41.583Z"
 }
