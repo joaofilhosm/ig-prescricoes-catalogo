@@ -157,7 +157,7 @@
   },
   "ignorados": {
     "https://www.instagram.com/p/DgGzPc5JVii/": {
-      "quando": "2026-12-03T18:40:45.513Z",
+      "quando": "2026-12-03T18:54:46.272Z",
       "motivo": "fora do padrão (marcador Rp/)"
     },
     "https://www.instagram.com/p/DgEUIuwpXQd/": {
@@ -228,15 +228,15 @@
     }
   },
   "ultimoCiclo": {
-    "quando": "2026-12-03T18:40:45.513Z",
+    "quando": "2026-12-03T18:54:46.272Z",
     "fonte": "graph",
     "novos": 0,
     "total": 40,
     "publicado": false,
-    "erros": 1,
+    "erros": 0,
     "postsProcessados": 0,
     "limite": 1,
-    "duracaoSegundos": 784
+    "duracaoSegundos": 173
   },
-  "atualizadoEm": "2026-12-03T18:53:49.777Z"
+  "atualizadoEm": "2026-12-03T18:57:39.721Z"
 }
