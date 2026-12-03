@@ -136,6 +136,10 @@
     "https://www.instagram.com/p/DgGzPc5JVii/": {
       "quando": "2026-12-03T16:45:12.116Z",
       "motivo": "fora do padrão (marcador Rp/)"
+    },
+    "https://www.instagram.com/p/DgEUIuwpXQd/": {
+      "quando": "2026-12-03T16:45:12.116Z",
+      "motivo": "fora do padrão (marcador Rp/)"
     }
   },
   "erros": {
@@ -156,5 +160,5 @@
     "publicado": true,
     "erros": 2
   },
-  "atualizadoEm": "2026-12-03T16:46:42.868Z"
+  "atualizadoEm": "2026-12-03T16:47:36.879Z"
 }
