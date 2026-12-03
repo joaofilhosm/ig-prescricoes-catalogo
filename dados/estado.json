@@ -173,7 +173,7 @@
       "motivo": "fora do padrão (marcador Rp/, caso clínico)"
     },
     "https://www.instagram.com/p/DgFho2Wpfwz/": {
-      "quando": "2026-12-03T18:14:51.501Z",
+      "quando": "2026-12-03T18:54:46.272Z",
       "motivo": "fora do padrão (marcador Rp/)"
     },
     "https://www.instagram.com/p/DgDBCR9JQsD/": {
@@ -221,10 +221,6 @@
     "https://www.instagram.com/p/Dfx5gTUlrkb/": {
       "quando": "2026-12-03T17:02:38.498Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
-    },
-    "https://www.instagram.com/p/DgFho2Wpfwz/": {
-      "quando": "2026-12-03T18:40:45.513Z",
-      "erro": "Gemini indisponivel (cota) ate 2026-12-03T18:51:28.588Z"
     }
   },
   "ultimoCiclo": {
@@ -236,7 +232,7 @@
     "erros": 0,
     "postsProcessados": 0,
     "limite": 1,
-    "duracaoSegundos": 173
+    "duracaoSegundos": 464
   },
-  "atualizadoEm": "2026-12-03T18:57:39.721Z"
+  "atualizadoEm": "2026-12-03T19:02:30.361Z"
 }
