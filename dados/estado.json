@@ -6,8 +6,12 @@
     "https://www.instagram.com/p/DgaC-B8pcfC/": {
       "quando": "2026-12-03T16:15:15.502Z",
       "erro": "Ollama 400: {\"error\":\"this model does not support image input (ref: 1fb0ea14-e377-4ece-927f-0e80f5e1339c)\"}\n"
+    },
+    "https://www.instagram.com/p/DgXothLpdz9/": {
+      "quando": "2026-12-03T16:15:15.502Z",
+      "erro": "Ollama 400: {\"error\":\"this model does not support image input (ref: 8438a730-4544-4c3c-b4d9-e02baf029725)\"}\n"
     }
   },
   "ultimoCiclo": null,
-  "atualizadoEm": "2026-12-03T16:16:05.316Z"
+  "atualizadoEm": "2026-12-03T16:16:50.996Z"
 }
