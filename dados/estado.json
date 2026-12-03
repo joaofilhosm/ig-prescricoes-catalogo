@@ -46,8 +46,8 @@
       "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     },
     "https://www.instagram.com/p/DgXothLpdz9/": {
-      "quando": "2026-12-03T16:29:27.592Z",
-      "erro": "Nenhum provedor de visao configurado (GEMINI_API_KEY ou OLLAMA_API_KEY)."
+      "quando": "2026-12-03T16:33:20.626Z",
+      "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     }
   },
   "ultimoCiclo": {
@@ -58,5 +58,5 @@
     "publicado": true,
     "erros": 2
   },
-  "atualizadoEm": "2026-12-03T16:34:05.975Z"
+  "atualizadoEm": "2026-12-03T16:34:42.205Z"
 }
