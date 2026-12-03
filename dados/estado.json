@@ -156,7 +156,7 @@
       "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     },
     "https://www.instagram.com/p/DgFho2Wpfwz/": {
-      "quando": "2026-12-03T16:45:12.116Z",
+      "quando": "2026-12-03T16:53:22.578Z",
       "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     },
     "https://www.instagram.com/p/DgDBCR9JQsD/": {
@@ -200,5 +200,5 @@
     "publicado": true,
     "erros": 2
   },
-  "atualizadoEm": "2026-12-03T16:54:21.759Z"
+  "atualizadoEm": "2026-12-03T16:54:38.979Z"
 }
