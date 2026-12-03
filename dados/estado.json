@@ -29,7 +29,7 @@
   "ignorados": {},
   "erros": {
     "https://www.instagram.com/p/DgaC-B8pcfC/": {
-      "quando": "2026-12-03T16:27:05.467Z",
+      "quando": "2026-12-03T16:29:27.592Z",
       "erro": "Nenhum provedor de visao configurado (GEMINI_API_KEY ou OLLAMA_API_KEY)."
     },
     "https://www.instagram.com/p/DgXothLpdz9/": {
@@ -45,5 +45,5 @@
     "publicado": true,
     "erros": 2
   },
-  "atualizadoEm": "2026-12-03T16:27:25.461Z"
+  "atualizadoEm": "2026-12-03T16:29:51.172Z"
 }
