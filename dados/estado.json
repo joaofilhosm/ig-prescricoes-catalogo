@@ -24,49 +24,26 @@
         "idade e peso"
       ],
       "slides": 9
-    },
-    "https://www.instagram.com/p/DgXothLpdz9/": {
-      "ids": [
-        "alcoolismo-abstinencia",
-        "abstinencia-moderada-diazepam",
-        "alcoolismo-abstin-ncia",
-        "alcoolismowabstin-ncia-grave",
-        "alcoolismo-wernicke",
-        "alcoolismo-wernicke-2",
-        "alcoolismo-manutencao",
-        "alcoolismo-manutencao-2",
-        "alcoolismo-manutencao-3",
-        "alcoolismo-manutencao-4",
-        "alcoolismo-comorbididade"
-      ],
-      "quando": "2026-12-03T16:27:05.467Z",
-      "sinais": [
-        "marcador Rp/",
-        "assinatura e carimbo",
-        "antecedente",
-        "caso clínico",
-        "baseado em",
-        "posologia (Sig.)",
-        "atencao",
-        "idade e peso"
-      ],
-      "slides": 11
     }
   },
   "ignorados": {},
   "erros": {
     "https://www.instagram.com/p/DgaC-B8pcfC/": {
-      "quando": "2026-12-03T16:27:05.467Z",
+      "quando": "2026-12-03T16:29:27.592Z",
+      "erro": "Nenhum provedor de visao configurado (GEMINI_API_KEY ou OLLAMA_API_KEY)."
+    },
+    "https://www.instagram.com/p/DgXothLpdz9/": {
+      "quando": "2026-12-03T16:29:27.592Z",
       "erro": "Nenhum provedor de visao configurado (GEMINI_API_KEY ou OLLAMA_API_KEY)."
     }
   },
   "ultimoCiclo": {
-    "quando": "2026-12-03T16:27:05.467Z",
+    "quando": "2026-12-03T16:15:15.502Z",
     "fonte": "graph",
-    "novos": 11,
-    "total": 19,
-    "publicado": false,
-    "erros": 1
+    "novos": 8,
+    "total": 8,
+    "publicado": true,
+    "erros": 2
   },
-  "atualizadoEm": "2026-12-03T16:30:13.022Z"
+  "atualizadoEm": "2026-12-03T16:30:26.047Z"
 }
