@@ -24,17 +24,40 @@
         "idade e peso"
       ],
       "slides": 9
+    },
+    "https://www.instagram.com/p/DgXothLpdz9/": {
+      "ids": [
+        "alcoolismo-abstinencia",
+        "abstinencia-moderada-diazepam",
+        "alcoolismo-abstin-ncia",
+        "alcoolismowabstin-ncia-grave",
+        "alcoolismo-wernicke",
+        "alcoolismo-wernicke-2",
+        "alcoolismo-manutencao",
+        "alcoolismo-manutencao-2",
+        "alcoolismo-manutencao-3",
+        "alcoolismo-manutencao-4",
+        "alcoolismo-comorbididade"
+      ],
+      "quando": "2026-12-03T16:27:05.467Z",
+      "sinais": [
+        "marcador Rp/",
+        "assinatura e carimbo",
+        "antecedente",
+        "caso clínico",
+        "baseado em",
+        "posologia (Sig.)",
+        "atencao",
+        "idade e peso"
+      ],
+      "slides": 11
     }
   },
   "ignorados": {},
   "erros": {
     "https://www.instagram.com/p/DgaC-B8pcfC/": {
-      "quando": "2026-12-03T16:29:27.592Z",
+      "quando": "2026-12-03T16:27:05.467Z",
       "erro": "Nenhum provedor de visao configurado (GEMINI_API_KEY ou OLLAMA_API_KEY)."
-    },
-    "https://www.instagram.com/p/DgXothLpdz9/": {
-      "quando": "2026-12-03T16:15:15.502Z",
-      "erro": "Ollama 400: {\"error\":\"this model does not support image input (ref: 8438a730-4544-4c3c-b4d9-e02baf029725)\"}\n"
     }
   },
   "ultimoCiclo": {
@@ -45,5 +68,5 @@
     "publicado": true,
     "erros": 2
   },
-  "atualizadoEm": "2026-12-03T16:29:51.172Z"
+  "atualizadoEm": "2026-12-03T16:30:11.977Z"
 }
