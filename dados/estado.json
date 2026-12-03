@@ -221,15 +221,22 @@
     "https://www.instagram.com/p/Dfx5gTUlrkb/": {
       "quando": "2026-12-03T17:02:38.498Z",
       "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
+    },
+    "https://www.instagram.com/p/DgGzPc5JVii/": {
+      "quando": "2026-12-03T18:14:51.501Z",
+      "erro": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
     }
   },
   "ultimoCiclo": {
-    "quando": "2026-12-03T17:43:56.563Z",
+    "quando": "2026-12-03T18:14:51.501Z",
     "fonte": "graph",
-    "novos": 7,
+    "novos": 0,
     "total": 40,
-    "publicado": true,
-    "erros": 0
+    "publicado": false,
+    "erros": 1,
+    "postsProcessados": 0,
+    "limite": 2,
+    "duracaoSegundos": 231
   },
-  "atualizadoEm": "2026-12-03T18:11:20.547Z"
+  "atualizadoEm": "2026-12-03T18:18:42.476Z"
 }
