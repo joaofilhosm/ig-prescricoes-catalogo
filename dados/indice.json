@@ -126,51 +126,9 @@
   "tags": "Combo 5 em 1 . apostila 2 de 5 Rivaroxabana 15 mg Rivaroxabana 20 mg Paracetamol 750 mg"
  },
  {
-  "id": "depressao-no-adolescente",
-  "q": "Depressão no adolescente",
-  "area": "Pediatria",
-  "ped": true,
-  "tipo": "prescricao",
-  "n": 1,
-  "a": 0,
-  "e": 0,
-  "doc": "Prescrição (Instagram)",
-  "fonte": "Instagram @patoresumida",
-  "n_fontes": 1,
-  "tags": "Psiquiatria Depressão no adolescente Fluoxetina 20 mg/mL (gotas) Psicoterapia (TCC ou interpessoal) Plano de segurança PHQ-A 17 · TCC sem melho"
- },
- {
-  "id": "infancia-e-adolescencia-ansiedade",
-  "q": "Infância e adolescência . ansiedade",
-  "area": "Pediatria",
-  "ped": true,
-  "tipo": "prescricao",
-  "n": 1,
-  "a": 0,
-  "e": 0,
-  "doc": "Prescrição (Instagram)",
-  "fonte": "Instagram @patoresumida",
-  "n_fontes": 1,
-  "tags": "Psiquiatria Infância e adolescência . ansiedade Sertralina 50 mg TCC com exposição gradual SCARED 38 . TCC parcial"
- },
- {
-  "id": "bipolar-no-adolescente",
-  "q": "Bipolar no adolescente",
-  "area": "Pediatria",
-  "ped": true,
-  "tipo": "prescricao",
-  "n": 1,
-  "a": 0,
-  "e": 0,
-  "doc": "Prescrição (Instagram)",
-  "fonte": "Instagram @patoresumida",
-  "n_fontes": 1,
-  "tags": "Psiquiatria Bipolar no adolescente Aripiprazol 10 mg Avaliação no CAPSi Psicoeducação familiar Tia materna com TAB"
- },
- {
-  "id": "autismo-com-irritabilidade",
-  "q": "Autismo com irritabilidade",
-  "area": "Psiquiatria",
+  "id": "sala-vermelha-choque-e-sepse",
+  "q": "Sala vermelha \u0019 choque e sepse",
+  "area": "UTI e sala vermelha",
   "ped": false,
   "tipo": "prescricao",
   "n": 1,
@@ -179,12 +137,12 @@
   "doc": "Prescrição (Instagram)",
   "fonte": "Instagram @patoresumida",
   "n_fontes": 1,
-  "tags": "Psiquiatria Autismo com irritabilidade Risperidona 1 mg/mL (solução oral) Intervenção comportamental TEA nível 2 de suporte"
+  "tags": "Sala vermelha \u0019 choque e sepse Hemoculturas e lactato Ringer lactato Ceftriaxona 2 g + azitromicina 500 mg IV Noradrenalina 4 mg em 250 mL de SG 5% Hipertenso"
  },
  {
-  "id": "inf-ncia-e-adolesc-ncia-neurodesenvolvimento",
-  "q": "Inf\"ncia e adolesc\"ncia \" neurodesenvolvimento",
-  "area": "Psiquiatria",
+  "id": "sala-vermelha-neurologia",
+  "q": "Sala vermelha  neurologia",
+  "area": "Posto de saúde — crônicos e rotina",
   "ped": false,
   "tipo": "prescricao",
   "n": 1,
@@ -193,12 +151,12 @@
   "doc": "Prescrição (Instagram)",
   "fonte": "Instagram @patoresumida",
   "n_fontes": 1,
-  "tags": "Psiquiatria Inf\"ncia e adolesc\"ncia \" neurodesenvolvimento Melatonina 1 mg/mL (solu\"\"o) Rotina de sono TEA n\"vel 1"
+  "tags": "Sala vermelha  neurologia Tenecteplase IV 0,25 mg/kg Controle da PA < 185  110 Labetalol 10 a 20 mg IV em 2 min Trombectomia mecnica imediata HAS  ritmo irregular"
  },
  {
-  "id": "tiques-e-tourette",
-  "q": "Tiques e tourette",
-  "area": "Psiquiatria",
+  "id": "sala-amarela-metabolico",
+  "q": "Sala amarela . metabólico",
+  "area": "Cardio, neuro e emergência",
   "ped": false,
   "tipo": "prescricao",
   "n": 1,
@@ -207,25 +165,11 @@
   "doc": "Prescrição (Instagram)",
   "fonte": "Instagram @patoresumida",
   "n_fontes": 1,
-  "tags": "Psiquiatria Tiques e tourette Terapia comportamental (CBIT) Psicoeducação Aripiprazol 5 mg Tiques desde os 7 anos"
+  "tags": "Sala amarela . metabólico Gluconato de cálcio 10% Insulina regular 10 UI Salbutamol nebulizado Remover o potássio DRC estágio 4"
  },
  {
-  "id": "enurese-noturna",
-  "q": "Enurese noturna",
-  "area": "Psiquiatria",
-  "ped": false,
-  "tipo": "prescricao",
-  "n": 1,
-  "a": 0,
-  "e": 0,
-  "doc": "Prescrição (Instagram)",
-  "fonte": "Instagram @patoresumida",
-  "n_fontes": 1,
-  "tags": "Psiquiatria Enurese noturna Alarme de enurese Desmopressina 0,2 mg Orientações Nunca seco > 6 meses"
- },
- {
-  "id": "infancia-e-adolescencia-psicose",
-  "q": "Infância e adolescência . psicose",
+  "id": "abstinencia-alcoolica",
+  "q": "Abstinência alcoólica",
   "area": "Pediatria",
   "ped": true,
   "tipo": "prescricao",
@@ -235,11 +179,25 @@
   "doc": "Prescrição (Instagram)",
   "fonte": "Instagram @patoresumida",
   "n_fontes": 1,
-  "tags": "Psiquiatria Infância e adolescência . psicose Risperidona 1 mg Programa de primeiro episódio psicótico Abordagem do uso de maconha Maconha desde os 14"
+  "tags": "Abstinência alcoólica Diazepam 10 a 20 mg VO Tiamina 300 mg IV Hidratação e eletrólitos Ambiente calmo Etilismo há 15 anos"
  },
  {
-  "id": "infancia-e-adolescencia-risco",
-  "q": "Infância e adolescência risco",
+  "id": "sala-amarela-infeccoes",
+  "q": "Sala amarela . infecções",
+  "area": "Gastro",
+  "ped": false,
+  "tipo": "prescricao",
+  "n": 1,
+  "a": 0,
+  "e": 0,
+  "doc": "Prescrição (Instagram)",
+  "fonte": "Instagram @patoresumida",
+  "n_fontes": 1,
+  "tags": "Sala amarela . infecções SF 0,9% ou Ringer lactato Reavaliação Manutenção Dipirona 1 g IV Febre há 5 dias"
+ },
+ {
+  "id": "sala-verde-animais-peconhentos",
+  "q": "Sala verde . animais peçonhentos",
   "area": "Pediatria",
   "ped": true,
   "tipo": "prescricao",
@@ -249,6 +207,20 @@
   "doc": "Prescrição (Instagram)",
   "fonte": "Instagram @patoresumida",
   "n_fontes": 1,
-  "tags": "Psiquiatria Infância e adolescência risco Avaliação de risco Plano de segurança Psicoterapia (TCD para adolescentes ou TCC) Bullying na escola"
+  "tags": "Sala verde . animais peçonhentos Soro antiescorpiônico Lidocaína 2% sem vasoconstritor Dipirona 15 mg/kg IV UTI pediátrica Criança hígida"
+ },
+ {
+  "id": "lombalgia-aguda",
+  "q": "Lombalgia aguda",
+  "area": "Dor e musculoesquelético",
+  "ped": false,
+  "tipo": "prescricao",
+  "n": 1,
+  "a": 0,
+  "e": 0,
+  "doc": "Prescrição (Instagram)",
+  "fonte": "Instagram @patoresumida",
+  "n_fontes": 1,
+  "tags": "Lombalgia aguda Ibuprofeno 600 mg Ciclobenzaprina 5 mg Calor local Sem comorbidades"
  }
 ]
