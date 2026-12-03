@@ -29,8 +29,8 @@
   "ignorados": {},
   "erros": {
     "https://www.instagram.com/p/DgaC-B8pcfC/": {
-      "quando": "2026-12-03T16:15:15.502Z",
-      "erro": "Ollama 400: {\"error\":\"this model does not support image input (ref: 1fb0ea14-e377-4ece-927f-0e80f5e1339c)\"}\n"
+      "quando": "2026-12-03T16:27:05.467Z",
+      "erro": "Nenhum provedor de visao configurado (GEMINI_API_KEY ou OLLAMA_API_KEY)."
     },
     "https://www.instagram.com/p/DgXothLpdz9/": {
       "quando": "2026-12-03T16:15:15.502Z",
@@ -45,5 +45,5 @@
     "publicado": true,
     "erros": 2
   },
-  "atualizadoEm": "2026-12-03T16:17:44.419Z"
+  "atualizadoEm": "2026-12-03T16:27:25.461Z"
 }
