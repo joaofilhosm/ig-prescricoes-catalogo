@@ -130,6 +130,29 @@
         "caso clínico"
       ],
       "slides": 9
+    },
+    "https://www.instagram.com/p/DgIIZbCpVBL/": {
+      "ids": [
+        "anafilaxia",
+        "edema-agudo-de-pulmao",
+        "estado-de-mal-epileptico",
+        "sala-amarela-cardiovascular",
+        "sala-amarela-metabolico-2",
+        "colica-renal",
+        "migranea"
+      ],
+      "quando": "2026-12-03T17:43:56.563Z",
+      "sinais": [
+        "marcador Rp/",
+        "assinatura e carimbo",
+        "antecedente",
+        "caso clínico",
+        "baseado em",
+        "posologia (Sig.)",
+        "atencao",
+        "idade e peso"
+      ],
+      "slides": 8
     }
   },
   "ignorados": {
@@ -205,12 +228,12 @@
     }
   },
   "ultimoCiclo": {
-    "quando": "2026-12-03T16:42:49.529Z",
+    "quando": "2026-12-03T17:43:56.563Z",
     "fonte": "graph",
-    "novos": 8,
-    "total": 33,
+    "novos": 7,
+    "total": 40,
     "publicado": true,
-    "erros": 2
+    "erros": 0
   },
-  "atualizadoEm": "2026-12-03T17:49:21.749Z"
+  "atualizadoEm": "2026-12-03T17:49:29.073Z"
 }
