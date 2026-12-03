@@ -37,14 +37,35 @@
         "posologia (Sig.)"
       ],
       "slides": 6
+    },
+    "https://www.instagram.com/p/DgaC-B8pcfC/": {
+      "ids": [
+        "depressao-no-adolescente",
+        "infancia-e-adolescencia-ansiedade",
+        "bipolar-no-adolescente",
+        "autismo-com-irritabilidade",
+        "inf-ncia-e-adolesc-ncia-neurodesenvolvimento",
+        "tiques-e-tourette",
+        "enurese-noturna",
+        "infancia-e-adolescencia-psicose",
+        "infancia-e-adolescencia-risco"
+      ],
+      "quando": "2026-12-03T16:32:32.811Z",
+      "sinais": [
+        "marcador Rp/",
+        "assinatura e carimbo",
+        "antecedente",
+        "caso clínico",
+        "baseado em",
+        "posologia (Sig.)",
+        "atencao",
+        "idade e peso"
+      ],
+      "slides": 10
     }
   },
   "ignorados": {},
   "erros": {
-    "https://www.instagram.com/p/DgaC-B8pcfC/": {
-      "quando": "2026-12-03T16:29:27.592Z",
-      "erro": "Nenhum provedor de visao configurado (GEMINI_API_KEY ou OLLAMA_API_KEY)."
-    },
     "https://www.instagram.com/p/DgXothLpdz9/": {
       "quando": "2026-12-03T16:29:27.592Z",
       "erro": "Nenhum provedor de visao configurado (GEMINI_API_KEY ou OLLAMA_API_KEY)."
@@ -58,5 +79,5 @@
     "publicado": true,
     "erros": 2
   },
-  "atualizadoEm": "2026-12-03T16:31:03.374Z"
+  "atualizadoEm": "2026-12-03T16:34:00.723Z"
 }
