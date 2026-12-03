@@ -135,7 +135,7 @@
   "ignorados": {},
   "erros": {
     "https://www.instagram.com/p/DgIIZbCpVBL/": {
-      "quando": "2026-12-03T16:42:49.529Z",
+      "quando": "2026-12-03T16:45:12.116Z",
       "erro": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     },
     "https://www.instagram.com/p/DgGzPc5JVii/": {
@@ -151,5 +151,5 @@
     "publicado": true,
     "erros": 2
   },
-  "atualizadoEm": "2026-12-03T16:45:01.517Z"
+  "atualizadoEm": "2026-12-03T16:45:40.351Z"
 }
