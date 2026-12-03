@@ -1,0 +1,23 @@
+{
+  "versao": 1,
+  "processados": {
+    "https://www.instagram.com/p/EXEMPLO/": {
+      "id": "depressao-no-adolescente",
+      "quando": "2026-12-03T15:45:53.694Z",
+      "sinais": [
+        "marcador Rp/",
+        "assinatura e carimbo",
+        "antecedente",
+        "caso clínico",
+        "baseado em",
+        "posologia (Sig.)",
+        "atencao"
+      ],
+      "slides": 1
+    }
+  },
+  "ignorados": {},
+  "erros": {},
+  "ultimoCiclo": null,
+  "atualizadoEm": "2026-12-03T15:48:23.825Z"
+}
