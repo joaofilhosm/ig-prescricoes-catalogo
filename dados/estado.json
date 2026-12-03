@@ -72,12 +72,12 @@
     }
   },
   "ultimoCiclo": {
-    "quando": "2026-12-03T16:29:27.592Z",
+    "quando": "2026-12-03T16:32:32.811Z",
     "fonte": "graph",
-    "novos": 1,
-    "total": 9,
+    "novos": 9,
+    "total": 18,
     "publicado": true,
-    "erros": 2
+    "erros": 0
   },
-  "atualizadoEm": "2026-12-03T16:34:00.723Z"
+  "atualizadoEm": "2026-12-03T16:34:03.304Z"
 }
