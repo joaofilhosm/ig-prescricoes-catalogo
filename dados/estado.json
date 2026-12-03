@@ -37,6 +37,13 @@
       "erro": "Ollama 400: {\"error\":\"this model does not support image input (ref: 8438a730-4544-4c3c-b4d9-e02baf029725)\"}\n"
     }
   },
-  "ultimoCiclo": null,
-  "atualizadoEm": "2026-12-03T16:17:41.583Z"
+  "ultimoCiclo": {
+    "quando": "2026-12-03T16:15:15.502Z",
+    "fonte": "graph",
+    "novos": 8,
+    "total": 8,
+    "publicado": true,
+    "erros": 2
+  },
+  "atualizadoEm": "2026-12-03T16:17:44.419Z"
 }
